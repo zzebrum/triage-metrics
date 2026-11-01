@@ -1,14 +1,14 @@
 {
   "meta": {
-    "collected_at": "2026-10-01T09:13:15+00:00",
+    "collected_at": "2026-11-01T09:29:01+00:00",
     "cohort_start": "2026-02-01T00:00:00Z",
-    "cohort_end": "2026-10-01T00:00:00Z",
+    "cohort_end": "2026-11-01T00:00:00Z",
     "cohort_source": "snapshot",
-    "excluded_issues": 438,
-    "excluded_by_creator": 289,
-    "excluded_by_label": 56,
+    "excluded_issues": 475,
+    "excluded_by_creator": 316,
+    "excluded_by_label": 61,
     "excluded_by_repo": 37,
-    "excluded_by_team": 56,
+    "excluded_by_team": 61,
     "excluded_creators": [
       "adguard-bot",
       "adguard-octobuddy[bot]"
@@ -21,20 +21,20 @@
     }
   },
   "summary": {
-    "issues_in_cohort": 1134,
-    "ownership_intervals": 1149,
-    "completed_intervals": 1102,
-    "active_intervals": 47,
-    "handed_off_to_development": 305,
-    "resolved_by_triager": 649,
+    "issues_in_cohort": 1330,
+    "ownership_intervals": 1339,
+    "completed_intervals": 1296,
+    "active_intervals": 43,
+    "handed_off_to_development": 379,
+    "resolved_by_triager": 751,
     "spam_or_invalid": 0,
-    "older_than_72h": 40,
-    "older_than_48h": 42,
-    "excluded_issues": 438,
-    "excluded_by_creator": 289,
-    "excluded_by_label": 56,
+    "older_than_72h": 34,
+    "older_than_48h": 38,
+    "excluded_issues": 475,
+    "excluded_by_creator": 316,
+    "excluded_by_label": 61,
     "excluded_by_repo": 37,
-    "excluded_by_team": 56,
+    "excluded_by_team": 61,
     "months": [
       "2026-02",
       "2026-03",
@@ -43,7 +43,8 @@
       "2026-06",
       "2026-07",
       "2026-08",
-      "2026-09"
+      "2026-09",
+      "2026-10"
     ],
     "sample_buckets": {
       "2026-02": "2026-02",
@@ -53,7 +54,8 @@
       "2026-06": "2026-06",
       "2026-07": "2026-07",
       "2026-08": "2026-08",
-      "2026-09": "2026-09"
+      "2026-09": "2026-09",
+      "2026-10": "2026-10"
     }
   },
   "workload": {
@@ -105,30 +107,39 @@
       },
       "2026-07": {
         "handled": 25,
-        "completed": 24,
+        "completed": 25,
         "resolved_by_triager": 12,
-        "handed_off_to_development": 9,
+        "handed_off_to_development": 10,
         "spam_or_invalid": 0,
         "handoffs_received": 4,
         "handoffs_made": 3
       },
       "2026-08": {
         "handled": 33,
-        "completed": 30,
-        "resolved_by_triager": 20,
+        "completed": 33,
+        "resolved_by_triager": 22,
         "handed_off_to_development": 6,
+        "spam_or_invalid": 0,
+        "handoffs_received": 2,
+        "handoffs_made": 5
+      },
+      "2026-09": {
+        "handled": 37,
+        "completed": 36,
+        "resolved_by_triager": 20,
+        "handed_off_to_development": 11,
         "spam_or_invalid": 0,
         "handoffs_received": 2,
         "handoffs_made": 4
       },
-      "2026-09": {
-        "handled": 37,
-        "completed": 34,
-        "resolved_by_triager": 21,
-        "handed_off_to_development": 9,
+      "2026-10": {
+        "handled": 46,
+        "completed": 38,
+        "resolved_by_triager": 22,
+        "handed_off_to_development": 16,
         "spam_or_invalid": 0,
-        "handoffs_received": 2,
-        "handoffs_made": 3
+        "handoffs_received": 0,
+        "handoffs_made": 0
       }
     },
     "ESurina": {
@@ -197,9 +208,18 @@
       },
       "2026-09": {
         "handled": 13,
+        "completed": 11,
+        "resolved_by_triager": 7,
+        "handed_off_to_development": 3,
+        "spam_or_invalid": 0,
+        "handoffs_received": 0,
+        "handoffs_made": 0
+      },
+      "2026-10": {
+        "handled": 15,
         "completed": 6,
-        "resolved_by_triager": 3,
-        "handed_off_to_development": 2,
+        "resolved_by_triager": 5,
+        "handed_off_to_development": 1,
         "spam_or_invalid": 0,
         "handoffs_received": 0,
         "handoffs_made": 0
@@ -261,22 +281,31 @@
         "handoffs_made": 2
       },
       "2026-08": {
-        "handled": 15,
-        "completed": 15,
+        "handled": 14,
+        "completed": 14,
         "resolved_by_triager": 6,
-        "handed_off_to_development": 9,
+        "handed_off_to_development": 8,
         "spam_or_invalid": 0,
         "handoffs_received": 1,
         "handoffs_made": 0
       },
       "2026-09": {
         "handled": 20,
-        "completed": 18,
-        "resolved_by_triager": 5,
-        "handed_off_to_development": 10,
+        "completed": 20,
+        "resolved_by_triager": 6,
+        "handed_off_to_development": 11,
         "spam_or_invalid": 0,
         "handoffs_received": 1,
         "handoffs_made": 3
+      },
+      "2026-10": {
+        "handled": 18,
+        "completed": 16,
+        "resolved_by_triager": 7,
+        "handed_off_to_development": 8,
+        "spam_or_invalid": 0,
+        "handoffs_received": 0,
+        "handoffs_made": 0
       }
     },
     "KolbasovAnton": {
@@ -345,11 +374,20 @@
       },
       "2026-09": {
         "handled": 19,
-        "completed": 14,
-        "resolved_by_triager": 7,
-        "handed_off_to_development": 7,
+        "completed": 19,
+        "resolved_by_triager": 9,
+        "handed_off_to_development": 10,
         "spam_or_invalid": 0,
         "handoffs_received": 0,
+        "handoffs_made": 0
+      },
+      "2026-10": {
+        "handled": 17,
+        "completed": 16,
+        "resolved_by_triager": 9,
+        "handed_off_to_development": 7,
+        "spam_or_invalid": 0,
+        "handoffs_received": 1,
         "handoffs_made": 0
       }
     },
@@ -392,8 +430,8 @@
       },
       "2026-06": {
         "handled": 3,
-        "completed": 2,
-        "resolved_by_triager": 0,
+        "completed": 3,
+        "resolved_by_triager": 1,
         "handed_off_to_development": 2,
         "spam_or_invalid": 0,
         "handoffs_received": 0,
@@ -419,9 +457,18 @@
       },
       "2026-09": {
         "handled": 11,
-        "completed": 10,
-        "resolved_by_triager": 5,
+        "completed": 11,
+        "resolved_by_triager": 6,
         "handed_off_to_development": 4,
+        "spam_or_invalid": 0,
+        "handoffs_received": 0,
+        "handoffs_made": 0
+      },
+      "2026-10": {
+        "handled": 15,
+        "completed": 10,
+        "resolved_by_triager": 6,
+        "handed_off_to_development": 3,
         "spam_or_invalid": 0,
         "handoffs_received": 0,
         "handoffs_made": 0
@@ -429,10 +476,10 @@
     },
     "dmitriivqa39": {
       "2026-02": {
-        "handled": 24,
-        "completed": 24,
+        "handled": 25,
+        "completed": 25,
         "resolved_by_triager": 20,
-        "handed_off_to_development": 3,
+        "handed_off_to_development": 4,
         "spam_or_invalid": 0,
         "handoffs_received": 0,
         "handoffs_made": 1
@@ -492,13 +539,22 @@
         "handoffs_made": 1
       },
       "2026-09": {
-        "handled": 18,
-        "completed": 17,
-        "resolved_by_triager": 8,
+        "handled": 19,
+        "completed": 19,
+        "resolved_by_triager": 10,
         "handed_off_to_development": 9,
         "spam_or_invalid": 0,
         "handoffs_received": 3,
         "handoffs_made": 0
+      },
+      "2026-10": {
+        "handled": 22,
+        "completed": 20,
+        "resolved_by_triager": 8,
+        "handed_off_to_development": 10,
+        "spam_or_invalid": 0,
+        "handoffs_received": 0,
+        "handoffs_made": 1
       }
     },
     "maxikuzmin": {
@@ -557,7 +613,7 @@
         "handoffs_made": 0
       },
       "2026-08": {
-        "handled": 33,
+        "handled": 32,
         "completed": 31,
         "resolved_by_triager": 18,
         "handed_off_to_development": 3,
@@ -566,13 +622,22 @@
         "handoffs_made": 2
       },
       "2026-09": {
-        "handled": 15,
-        "completed": 9,
-        "resolved_by_triager": 3,
-        "handed_off_to_development": 3,
+        "handled": 16,
+        "completed": 16,
+        "resolved_by_triager": 6,
+        "handed_off_to_development": 4,
         "spam_or_invalid": 0,
         "handoffs_received": 0,
         "handoffs_made": 1
+      },
+      "2026-10": {
+        "handled": 27,
+        "completed": 25,
+        "resolved_by_triager": 15,
+        "handed_off_to_development": 5,
+        "spam_or_invalid": 0,
+        "handoffs_received": 0,
+        "handoffs_made": 0
       }
     },
     "oksenina": {
@@ -614,8 +679,8 @@
       },
       "2026-06": {
         "handled": 10,
-        "completed": 8,
-        "resolved_by_triager": 6,
+        "completed": 9,
+        "resolved_by_triager": 7,
         "handed_off_to_development": 0,
         "spam_or_invalid": 0,
         "handoffs_received": 0,
@@ -641,11 +706,20 @@
       },
       "2026-09": {
         "handled": 5,
-        "completed": 0,
-        "resolved_by_triager": 0,
-        "handed_off_to_development": 0,
+        "completed": 4,
+        "resolved_by_triager": 1,
+        "handed_off_to_development": 2,
         "spam_or_invalid": 0,
         "handoffs_received": 1,
+        "handoffs_made": 0
+      },
+      "2026-10": {
+        "handled": 12,
+        "completed": 10,
+        "resolved_by_triager": 4,
+        "handed_off_to_development": 3,
+        "spam_or_invalid": 0,
+        "handoffs_received": 0,
         "handoffs_made": 0
       }
     },
@@ -705,22 +779,31 @@
         "handoffs_made": 5
       },
       "2026-08": {
-        "handled": 23,
-        "completed": 23,
-        "resolved_by_triager": 10,
+        "handled": 24,
+        "completed": 24,
+        "resolved_by_triager": 11,
         "handed_off_to_development": 12,
         "spam_or_invalid": 0,
-        "handoffs_received": 3,
+        "handoffs_received": 4,
         "handoffs_made": 1
       },
       "2026-09": {
-        "handled": 21,
-        "completed": 17,
-        "resolved_by_triager": 7,
-        "handed_off_to_development": 8,
+        "handled": 22,
+        "completed": 22,
+        "resolved_by_triager": 9,
+        "handed_off_to_development": 11,
         "spam_or_invalid": 0,
-        "handoffs_received": 2,
+        "handoffs_received": 3,
         "handoffs_made": 2
+      },
+      "2026-10": {
+        "handled": 15,
+        "completed": 13,
+        "resolved_by_triager": 6,
+        "handed_off_to_development": 7,
+        "spam_or_invalid": 0,
+        "handoffs_received": 0,
+        "handoffs_made": 0
       }
     }
   },
@@ -762,25 +845,32 @@
         "count": 19
       },
       "2026-07": {
-        "avg_h": 127.873,
-        "median_h": 64.84277777777777,
-        "p75_h": 123.22722222222222,
-        "p90_h": 280.885,
-        "count": 24
+        "avg_h": 196.736,
+        "median_h": 66.14222222222222,
+        "p75_h": 198.8661111111111,
+        "p90_h": 405.3425,
+        "count": 25
       },
       "2026-08": {
-        "avg_h": 227.624,
-        "median_h": 101.09597222222223,
-        "p75_h": 347.45722222222224,
-        "p90_h": 692.4008333333334,
-        "count": 30
+        "avg_h": 324.948,
+        "median_h": 118.34833333333333,
+        "p75_h": 524.9888888888889,
+        "p90_h": 956.2511111111111,
+        "count": 33
       },
       "2026-09": {
-        "avg_h": 105.913,
-        "median_h": 46.176249999999996,
-        "p75_h": 93.03333333333333,
-        "p90_h": 341.35055555555556,
-        "count": 34
+        "avg_h": 152.429,
+        "median_h": 54.392916666666665,
+        "p75_h": 108.65194444444444,
+        "p90_h": 525.6433333333333,
+        "count": 36
+      },
+      "2026-10": {
+        "avg_h": 57.145,
+        "median_h": 26.81652777777778,
+        "p75_h": 55.2375,
+        "p90_h": 143.79861111111111,
+        "count": 38
       }
     },
     "ESurina": {
@@ -834,10 +924,17 @@
         "count": 8
       },
       "2026-09": {
-        "avg_h": 82.979,
-        "median_h": 52.30013888888889,
-        "p75_h": 100.85722222222222,
-        "p90_h": 100.85722222222222,
+        "avg_h": 194.605,
+        "median_h": 202.02083333333334,
+        "p75_h": 240.10111111111112,
+        "p90_h": 286.51944444444445,
+        "count": 11
+      },
+      "2026-10": {
+        "avg_h": 37.58,
+        "median_h": 42.56722222222222,
+        "p75_h": 57.10305555555556,
+        "p90_h": 57.10305555555556,
         "count": 6
       }
     },
@@ -885,18 +982,25 @@
         "count": 14
       },
       "2026-08": {
-        "avg_h": 67.774,
-        "median_h": 45.30277777777778,
+        "avg_h": 61.913,
+        "median_h": 39.79125,
         "p75_h": 128.91083333333333,
-        "p90_h": 149.82583333333332,
-        "count": 15
+        "p90_h": 147.71,
+        "count": 14
       },
       "2026-09": {
-        "avg_h": 73.601,
-        "median_h": 55.87986111111111,
+        "avg_h": 103.338,
+        "median_h": 59.81666666666667,
         "p75_h": 125.64555555555556,
-        "p90_h": 158.95083333333332,
-        "count": 18
+        "p90_h": 193.62444444444444,
+        "count": 20
+      },
+      "2026-10": {
+        "avg_h": 70.857,
+        "median_h": 50.97527777777778,
+        "p75_h": 96.54805555555555,
+        "p90_h": 140.60472222222222,
+        "count": 16
       }
     },
     "KolbasovAnton": {
@@ -950,11 +1054,18 @@
         "count": 8
       },
       "2026-09": {
-        "avg_h": 125.591,
-        "median_h": 81.27041666666668,
-        "p75_h": 198.605,
-        "p90_h": 285.0152777777778,
-        "count": 14
+        "avg_h": 176.55,
+        "median_h": 84.29416666666667,
+        "p75_h": 222.25083333333333,
+        "p90_h": 431.9188888888889,
+        "count": 19
+      },
+      "2026-10": {
+        "avg_h": 77.414,
+        "median_h": 49.07902777777778,
+        "p75_h": 123.36972222222222,
+        "p90_h": 166.0102777777778,
+        "count": 16
       }
     },
     "Swen90": {
@@ -987,11 +1098,11 @@
         "count": 7
       },
       "2026-06": {
-        "avg_h": 982.981,
-        "median_h": 982.9811111111112,
+        "avg_h": 1799.551,
+        "median_h": 1009.2555555555556,
         "p75_h": 1009.2555555555556,
-        "p90_h": 1009.2555555555556,
-        "count": 2
+        "p90_h": 3432.6905555555554,
+        "count": 3
       },
       "2026-07": {
         "avg_h": 539.332,
@@ -1008,20 +1119,27 @@
         "count": 8
       },
       "2026-09": {
-        "avg_h": 139.021,
-        "median_h": 123.88902777777778,
+        "avg_h": 196.458,
+        "median_h": 132.93444444444444,
         "p75_h": 239.965,
-        "p90_h": 244.62472222222223,
+        "p90_h": 256.9263888888889,
+        "count": 11
+      },
+      "2026-10": {
+        "avg_h": 82.846,
+        "median_h": 42.61888888888889,
+        "p75_h": 104.19611111111111,
+        "p90_h": 250.13805555555555,
         "count": 10
       }
     },
     "dmitriivqa39": {
       "2026-02": {
-        "avg_h": 92.69,
-        "median_h": 63.28597222222223,
+        "avg_h": 88.991,
+        "median_h": 61.79,
         "p75_h": 115.40055555555556,
         "p90_h": 274.41,
-        "count": 24
+        "count": 25
       },
       "2026-03": {
         "avg_h": 59.966,
@@ -1066,11 +1184,18 @@
         "count": 26
       },
       "2026-09": {
-        "avg_h": 22.418,
-        "median_h": 5.554166666666666,
+        "avg_h": 30.934,
+        "median_h": 5.92,
         "p75_h": 48.846111111111114,
-        "p90_h": 62.02194444444444,
-        "count": 17
+        "p90_h": 72.24111111111111,
+        "count": 19
+      },
+      "2026-10": {
+        "avg_h": 10.119,
+        "median_h": 4.258333333333333,
+        "p75_h": 7.887222222222222,
+        "p90_h": 17.4475,
+        "count": 20
       }
     },
     "maxikuzmin": {
@@ -1124,11 +1249,18 @@
         "count": 31
       },
       "2026-09": {
-        "avg_h": 85.314,
-        "median_h": 64.2713888888889,
-        "p75_h": 119.82111111111111,
-        "p90_h": 165.54888888888888,
-        "count": 9
+        "avg_h": 198.486,
+        "median_h": 142.685,
+        "p75_h": 318.6763888888889,
+        "p90_h": 423.95222222222225,
+        "count": 16
+      },
+      "2026-10": {
+        "avg_h": 83.613,
+        "median_h": 75.31388888888888,
+        "p75_h": 103.2275,
+        "p90_h": 138.37222222222223,
+        "count": 25
       }
     },
     "oksenina": {
@@ -1161,11 +1293,11 @@
         "count": 8
       },
       "2026-06": {
-        "avg_h": 740.448,
-        "median_h": 583.4913888888889,
-        "p75_h": 1205.183611111111,
-        "p90_h": 1416.0755555555556,
-        "count": 8
+        "avg_h": 1016.018,
+        "median_h": 787.2522222222223,
+        "p75_h": 1416.0755555555556,
+        "p90_h": 1420.3138888888889,
+        "count": 9
       },
       "2026-07": {
         "avg_h": 183.421,
@@ -1182,11 +1314,18 @@
         "count": 3
       },
       "2026-09": {
-        "avg_h": null,
-        "median_h": null,
-        "p75_h": null,
-        "p90_h": null,
-        "count": 0
+        "avg_h": 670.912,
+        "median_h": 647.6208333333334,
+        "p75_h": 698.5905555555555,
+        "p90_h": 890.9191666666667,
+        "count": 4
+      },
+      "2026-10": {
+        "avg_h": 115.854,
+        "median_h": 87.27138888888888,
+        "p75_h": 197.40694444444443,
+        "p90_h": 212.56583333333333,
+        "count": 10
       }
     },
     "pakifev": {
@@ -1233,18 +1372,25 @@
         "count": 18
       },
       "2026-08": {
-        "avg_h": 176.806,
-        "median_h": 101.7063888888889,
+        "avg_h": 170.438,
+        "median_h": 100.81041666666667,
         "p75_h": 306.31888888888886,
         "p90_h": 408.87638888888887,
-        "count": 23
+        "count": 24
       },
       "2026-09": {
-        "avg_h": 95.133,
-        "median_h": 71.27416666666667,
-        "p75_h": 147.95833333333334,
-        "p90_h": 174.77,
-        "count": 17
+        "avg_h": 108.076,
+        "median_h": 100.4726388888889,
+        "p75_h": 170.22583333333333,
+        "p90_h": 219.6197222222222,
+        "count": 22
+      },
+      "2026-10": {
+        "avg_h": 180.054,
+        "median_h": 169.18305555555557,
+        "p75_h": 265.16,
+        "p90_h": 414.26194444444445,
+        "count": 13
       }
     }
   },
@@ -1286,11 +1432,11 @@
         "count": 3
       },
       "2026-07": {
-        "avg_h": 173.601,
-        "median_h": 81.07416666666667,
-        "p75_h": 123.22722222222222,
-        "p90_h": 280.885,
-        "count": 9
+        "avg_h": 341.185,
+        "median_h": 81.27250000000001,
+        "p75_h": 280.885,
+        "p90_h": 754.5066666666667,
+        "count": 10
       },
       "2026-08": {
         "avg_h": 27.725,
@@ -1300,11 +1446,18 @@
         "count": 6
       },
       "2026-09": {
-        "avg_h": 109.767,
-        "median_h": 63.19888888888889,
-        "p75_h": 93.03333333333333,
-        "p90_h": 108.65194444444444,
-        "count": 9
+        "avg_h": 186.749,
+        "median_h": 76.7325,
+        "p75_h": 108.65194444444444,
+        "p90_h": 563.88,
+        "count": 11
+      },
+      "2026-10": {
+        "avg_h": 48.819,
+        "median_h": 26.37875,
+        "p75_h": 32.50361111111111,
+        "p90_h": 100.77388888888889,
+        "count": 16
       }
     },
     "ESurina": {
@@ -1358,11 +1511,18 @@
         "count": 0
       },
       "2026-09": {
-        "avg_h": 42.87,
-        "median_h": 42.87,
+        "avg_h": 95.92,
+        "median_h": 57.05,
         "p75_h": 57.05,
-        "p90_h": 57.05,
-        "count": 2
+        "p90_h": 202.02083333333334,
+        "count": 3
+      },
+      "2026-10": {
+        "avg_h": 77.163,
+        "median_h": 77.16305555555556,
+        "p75_h": 77.16305555555556,
+        "p90_h": 77.16305555555556,
+        "count": 1
       }
     },
     "IaroslavKhvorostenko": {
@@ -1409,18 +1569,25 @@
         "count": 8
       },
       "2026-08": {
-        "avg_h": 83.199,
-        "median_h": 68.02805555555555,
-        "p75_h": 135.14277777777778,
-        "p90_h": 149.82583333333332,
-        "count": 9
+        "avg_h": 74.87,
+        "median_h": 56.665416666666665,
+        "p75_h": 128.91083333333333,
+        "p90_h": 135.14277777777778,
+        "count": 8
       },
       "2026-09": {
-        "avg_h": 46.032,
-        "median_h": 55.87986111111111,
+        "avg_h": 99.956,
+        "median_h": 59.76694444444445,
         "p75_h": 63.950833333333335,
-        "p90_h": 87.2525,
-        "count": 10
+        "p90_h": 125.64555555555556,
+        "count": 11
+      },
+      "2026-10": {
+        "avg_h": 43.071,
+        "median_h": 34.47,
+        "p75_h": 56.67333333333333,
+        "p90_h": 75.16638888888889,
+        "count": 8
       }
     },
     "KolbasovAnton": {
@@ -1474,10 +1641,17 @@
         "count": 2
       },
       "2026-09": {
-        "avg_h": 106.497,
-        "median_h": 27.463055555555556,
-        "p75_h": 27.50583333333333,
-        "p90_h": 222.25083333333333,
+        "avg_h": 154.674,
+        "median_h": 30.11069444444444,
+        "p75_h": 222.25083333333333,
+        "p90_h": 459.0494444444444,
+        "count": 10
+      },
+      "2026-10": {
+        "avg_h": 78.819,
+        "median_h": 52.67472222222222,
+        "p75_h": 120.33555555555556,
+        "p90_h": 125.20861111111111,
         "count": 7
       }
     },
@@ -1537,15 +1711,22 @@
         "p75_h": 244.62472222222223,
         "p90_h": 256.9263888888889,
         "count": 4
+      },
+      "2026-10": {
+        "avg_h": 31.644,
+        "median_h": 34.623333333333335,
+        "p75_h": 34.623333333333335,
+        "p90_h": 50.614444444444445,
+        "count": 3
       }
     },
     "dmitriivqa39": {
       "2026-02": {
-        "avg_h": 86.265,
-        "median_h": 96.95472222222222,
+        "avg_h": 64.755,
+        "median_h": 71.69777777777777,
         "p75_h": 96.95472222222222,
         "p90_h": 115.40055555555556,
-        "count": 3
+        "count": 4
       },
       "2026-03": {
         "avg_h": 41.53,
@@ -1595,6 +1776,13 @@
         "p75_h": 5.92,
         "p90_h": 62.02194444444444,
         "count": 9
+      },
+      "2026-10": {
+        "avg_h": 3.542,
+        "median_h": 2.533888888888889,
+        "p75_h": 5.276388888888889,
+        "p90_h": 7.887222222222222,
+        "count": 10
       }
     },
     "maxikuzmin": {
@@ -1648,11 +1836,18 @@
         "count": 3
       },
       "2026-09": {
-        "avg_h": 40.088,
-        "median_h": 44.58722222222222,
-        "p75_h": 44.58722222222222,
-        "p90_h": 64.2713888888889,
-        "count": 3
+        "avg_h": 158.442,
+        "median_h": 54.42930555555556,
+        "p75_h": 64.2713888888889,
+        "p90_h": 513.505,
+        "count": 4
+      },
+      "2026-10": {
+        "avg_h": 58.965,
+        "median_h": 74.23361111111112,
+        "p75_h": 81.19,
+        "p90_h": 81.55222222222223,
+        "count": 5
       }
     },
     "oksenina": {
@@ -1706,11 +1901,18 @@
         "count": 0
       },
       "2026-09": {
-        "avg_h": null,
-        "median_h": null,
-        "p75_h": null,
-        "p90_h": null,
-        "count": 0
+        "avg_h": 743.785,
+        "median_h": 743.7851388888889,
+        "p75_h": 890.9191666666667,
+        "p90_h": 890.9191666666667,
+        "count": 2
+      },
+      "2026-10": {
+        "avg_h": 154.796,
+        "median_h": 174.58583333333334,
+        "p75_h": 174.58583333333334,
+        "p90_h": 246.92027777777778,
+        "count": 3
       }
     },
     "pakifev": {
@@ -1764,45 +1966,52 @@
         "count": 12
       },
       "2026-09": {
-        "avg_h": 108.957,
-        "median_h": 99.42222222222223,
+        "avg_h": 122.363,
+        "median_h": 147.95833333333334,
         "p75_h": 170.22583333333333,
-        "p90_h": 174.77,
-        "count": 8
+        "p90_h": 219.6197222222222,
+        "count": 11
+      },
+      "2026-10": {
+        "avg_h": 145.567,
+        "median_h": 169.18305555555557,
+        "p75_h": 197.6888888888889,
+        "p90_h": 265.16,
+        "count": 7
       }
     }
   },
   "dev_handoff_from_first_assignment": {
-    "avg_h": 186.803,
-    "median_h": 46.47472222222222,
-    "p75_h": 127.11972222222222,
-    "p90_h": 416.6377777777778,
-    "count": 305
+    "avg_h": 178.159,
+    "median_h": 45.99305555555556,
+    "p75_h": 126.65916666666666,
+    "p90_h": 411.7086111111111,
+    "count": 379
   },
   "outcomes": {
-    "handed_off_to_development": 305,
-    "handoff_to_triage": 69,
-    "resolved_by_triager": 649,
-    "still_active": 47,
-    "unassigned": 79
+    "handed_off_to_development": 379,
+    "handoff_to_triage": 72,
+    "resolved_by_triager": 751,
+    "still_active": 43,
+    "unassigned": 94
   },
   "aging": {
     "by_triager": {
-      "dmitriivqa39": 1,
+      "dmitriivqa39": 2,
+      "maxikuzmin": 4,
+      "ESurina": 11,
       "IaroslavKhvorostenko": 2,
-      "maxikuzmin": 9,
-      "KolbasovAnton": 5,
-      "Swen90": 2,
-      "oksenina": 10,
-      "ESurina": 7,
-      "AlexandrPkhm": 7,
-      "pakifev": 4
+      "oksenina": 7,
+      "Swen90": 5,
+      "AlexandrPkhm": 9,
+      "pakifev": 2,
+      "KolbasovAnton": 1
     },
     "by_age_bucket": {
-      "<24h": 3,
-      "24-48h": 2,
-      "48-72h": 2,
-      "72h+": 40
+      "<24h": 2,
+      "24-48h": 3,
+      "48-72h": 4,
+      "72h+": 34
     }
   }
 }

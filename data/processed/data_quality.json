@@ -7,7 +7,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdGuardMiniForMac",
@@ -17,7 +17,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdGuardMiniForMac",
@@ -27,7 +27,17 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "AdguardTeam/AdGuardMiniForMac",
+    "issue_number": 1247,
+    "issue_url": "https://github.com/AdguardTeam/AdGuardMiniForMac/issues/1247",
+    "issue_title": "VoiceOver support in AdGuard Mini for Mac",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdGuardVPNExtension",
@@ -37,7 +47,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdGuardVPNExtension",
@@ -47,7 +57,17 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "AdguardTeam/AdGuardVPNExtension",
+    "issue_number": 253,
+    "issue_url": "https://github.com/AdguardTeam/AdGuardVPNExtension/issues/253",
+    "issue_title": "Add a setting to hide the user's precise location",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdGuardVPNForWindows",
@@ -57,7 +77,17 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "AdguardTeam/AdGuardVPNForWindows",
+    "issue_number": 1252,
+    "issue_url": "https://github.com/AdguardTeam/AdGuardVPNForWindows/issues/1252",
+    "issue_title": "\u0414\u043e\u0431\u0430\u0432\u044c\u0442\u0435 \u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0443 \u0431\u043e\u043a\u043e\u0432\u044b\u0445 \u043a\u043d\u043e\u043f\u043e\u043a \u043c\u044b\u0448\u0438 \u00ab\u041d\u0430\u0437\u0430\u0434\u00bb \u0438 \u00ab\u0412\u043f\u0435\u0440\u0435\u0434\u00bb \u0434\u043b\u044f \u043d\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u0438",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardAssistant",
@@ -67,7 +97,7 @@
     "interval_id": null,
     "category": "non_triage_to_triage",
     "detail": "issue passed from non-triage assignee 'windwak3r' to triager 'dmitriivqa39'",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardAssistant",
@@ -77,7 +107,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardBrowserExtension",
@@ -87,7 +117,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardBrowserExtension",
@@ -97,7 +127,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardBrowserExtension",
@@ -107,7 +137,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardBrowserExtension",
@@ -117,7 +147,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardBrowserExtension",
@@ -127,7 +157,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardBrowserExtension",
@@ -137,7 +167,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardBrowserExtension",
@@ -147,7 +177,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardBrowserExtension",
@@ -157,17 +187,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
-  },
-  {
-    "repository": "AdguardTeam/AdguardBrowserExtension",
-    "issue_number": 3633,
-    "issue_url": "https://github.com/AdguardTeam/AdguardBrowserExtension/pull/3633",
-    "issue_title": "Update README and templates",
-    "interval_id": null,
-    "category": "no_triage_interval",
-    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForAndroid",
@@ -177,7 +197,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForAndroid",
@@ -187,7 +207,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -197,7 +217,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -207,7 +227,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -217,7 +237,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -227,7 +247,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -237,7 +257,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -247,7 +267,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -257,7 +277,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -267,7 +287,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -277,7 +297,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -287,7 +307,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -297,7 +317,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -307,7 +327,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -317,7 +337,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -327,7 +347,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
@@ -337,17 +357,27 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForMac",
     "issue_number": 1783,
     "issue_url": "https://github.com/AdguardTeam/AdguardForMac/issues/1783",
-    "issue_title": "Add a privileged helper tool for silent/automatic app updates",
+    "issue_title": "Remove password prompt after update and reinstall",
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "AdguardTeam/AdguardForMac",
+    "issue_number": 1810,
+    "issue_url": "https://github.com/AdguardTeam/AdguardForMac/issues/1810",
+    "issue_title": "Network Extension crashes with SIGABRT in AGPFProcessingUnit::feedMessageToPf (AGPFProcessingUnit.cpp:381) during session shutdown",
+    "interval_id": null,
+    "category": "multi_assignee",
+    "detail": "issue has multiple simultaneous assignees; only the primary assignee timeline was tracked",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForWindows",
@@ -357,7 +387,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForWindows",
@@ -367,7 +397,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForWindows",
@@ -377,7 +407,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForWindows",
@@ -387,7 +417,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForWindows",
@@ -397,7 +427,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForWindows",
@@ -407,7 +437,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForWindows",
@@ -417,7 +447,7 @@
     "interval_id": null,
     "category": "non_triage_to_triage",
     "detail": "issue passed from non-triage assignee 'zzebrum' to triager 'AlexandrPkhm'",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForWindows",
@@ -427,7 +457,37 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "AdguardTeam/AdguardForWindows",
+    "issue_number": 6255,
+    "issue_url": "https://github.com/AdguardTeam/AdguardForWindows/pull/6255",
+    "issue_title": "Further revision to templates",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "AdguardTeam/AdguardForWindows",
+    "issue_number": 6283,
+    "issue_url": "https://github.com/AdguardTeam/AdguardForWindows/issues/6283",
+    "issue_title": "SockFilter causes inability to connect to CoD: Modern Warfare 4 Relay",
+    "interval_id": null,
+    "category": "non_triage_to_triage",
+    "detail": "issue passed from non-triage assignee 'zzebrum' to triager 'AlexandrPkhm'",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "AdguardTeam/AdguardForWindows",
+    "issue_number": 6294,
+    "issue_url": "https://github.com/AdguardTeam/AdguardForWindows/issues/6294",
+    "issue_title": "AdGuard for Windows 7.x fails to start (\"Something went wrong\")",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForiOS",
@@ -437,7 +497,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForiOS",
@@ -447,7 +507,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForiOS",
@@ -457,7 +517,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/AdguardForiOS",
@@ -467,7 +527,27 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "AdguardTeam/AdguardForiOS",
+    "issue_number": 2561,
+    "issue_url": "https://github.com/AdguardTeam/AdguardForiOS/pull/2561",
+    "issue_title": "Use product version and build for Safari web extensions",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "AdguardTeam/AdguardForiOS",
+    "issue_number": 2577,
+    "issue_url": "https://github.com/AdguardTeam/AdguardForiOS/pull/2577",
+    "issue_title": "Avoid DNS tunnel restarts on Personal VPN path changes",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/BrowserAssistant",
@@ -477,7 +557,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/ContentBlocker",
@@ -487,7 +567,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/ContentBlocker",
@@ -497,7 +577,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/ContentBlocker",
@@ -507,7 +587,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/ContentBlocker",
@@ -517,7 +597,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/ContentBlocker",
@@ -527,7 +607,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/ContentBlocker",
@@ -537,17 +617,17 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/ContentBlocker",
     "issue_number": 598,
     "issue_url": "https://github.com/AdguardTeam/ContentBlocker/pull/598",
-    "issue_title": "Update README",
+    "issue_title": "Update README and templates",
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "AdguardTeam/PopupBlocker",
@@ -557,7 +637,17 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "AdguardTeam/PopupBlocker",
+    "issue_number": 357,
+    "issue_url": "https://github.com/AdguardTeam/PopupBlocker/pull/357",
+    "issue_title": "Prevent TinyShield updater side effects during builds",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -567,7 +657,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -577,7 +667,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -587,7 +677,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -597,7 +687,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -607,7 +697,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -617,7 +707,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -627,7 +717,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -637,7 +727,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -647,7 +737,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -657,7 +747,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -667,7 +757,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -677,7 +767,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -687,7 +777,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -697,7 +787,7 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   },
   {
     "repository": "TrustTunnel/TrustTunnelFlutterClient",
@@ -707,6 +797,46 @@
     "interval_id": null,
     "category": "no_triage_interval",
     "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
-    "data_collected_at": "2026-10-01T09:13:15+00:00"
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "TrustTunnel/TrustTunnelFlutterClient",
+    "issue_number": 80,
+    "issue_url": "https://github.com/TrustTunnel/TrustTunnelFlutterClient/issues/80",
+    "issue_title": "Support TLS authorization",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "TrustTunnel/TrustTunnelFlutterClient",
+    "issue_number": 81,
+    "issue_url": "https://github.com/TrustTunnel/TrustTunnelFlutterClient/issues/81",
+    "issue_title": "Add support for operating in SOCKS5 proxy mode on Android",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "TrustTunnel/TrustTunnelFlutterClient",
+    "issue_number": 84,
+    "issue_url": "https://github.com/TrustTunnel/TrustTunnelFlutterClient/pull/84",
+    "issue_title": "Linux vpn_plugin: Pigeon bindings, engine decoupling and unit tests",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
+  },
+  {
+    "repository": "TrustTunnel/TrustTunnelFlutterClient",
+    "issue_number": 85,
+    "issue_url": "https://github.com/TrustTunnel/TrustTunnelFlutterClient/pull/85",
+    "issue_title": "feat(linux): integrate with trusttunneld via D-Bus (depends on TrustTunnelClient#94)",
+    "interval_id": null,
+    "category": "no_triage_interval",
+    "detail": "cohort issue has no triage ownership interval (never assigned to a triage team member)",
+    "data_collected_at": "2026-11-01T09:29:01+00:00"
   }
 ]
